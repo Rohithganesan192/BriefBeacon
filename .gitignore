@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Amplify Gen 3 local-only files (do not commit)
+amplify.local.json
+.secrets/
+.amplify/
+
+# Environment variables, local credentials & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+aws-exports.js
+amplify_outputs.json
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
